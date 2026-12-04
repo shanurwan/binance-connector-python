@@ -1,10 +1,9 @@
 [tool.poetry]
-name = "binance-common"
-version = "4.11.0"
-description = "Binance Common Types and Utilities for Binance Connectors"
+name = "tkci-tp-test-common"
+version = "0.0.1"
+description = "Trusted Publishing test build from a fork. Not a real package; do not install."
 authors = ["Binance"]
 license = "MIT"
-readme = "README.md"
 include = ["CHANGELOG.md", "LICENCE", "README.md", "src/binance_common/py.typed"]
 packages = [
   { include = "binance_common", from = "src" }
